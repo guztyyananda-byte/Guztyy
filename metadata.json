@@ -1,0 +1,6 @@
+{
+  "name": "Obrol — Ruang Chat Real-Time",
+  "description": "Aplikasi komunikasi chat real-time dengan login Google dan verifikasi SMS nomor telepon, ruang obrolan WebSocket, database PostgreSQL, indikator pengetikan, dan notifikasi suara.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
